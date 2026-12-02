@@ -1,64 +1,66 @@
-<img src="banner.png" alt="Jutsu Studio: small open-source apps for manga, the Mac and Apple Health" width="100%">
+<a href="https://mangaki.app/"><img src="banner.jpg" alt="Jutsu Studio: Mangaki, a manga reader for iPhone and iPad, and the open-source tools around it" width="100%"></a>
 
-Jutsu Studio makes small open-source apps and command-line tools: a manga reader with the server and translators around it, Mac utilities for people who work with AI coding agents, and a way to get your Apple Health data off the phone.
+<p align="center">
+  <a href="https://github.com/jutsustudio/mangaki"><b>Mangaki</b></a> ·
+  <a href="https://github.com/jutsustudio/tanaki">tanaki</a> ·
+  <a href="https://github.com/jutsustudio/manga-translate">manga-translate</a> ·
+  <a href="https://github.com/jutsustudio/novel-translate">novel-translate</a> ·
+  <a href="https://mangaki.app/blog/">Blog</a> ·
+  <a href="https://mangaki.app/">mangaki.app</a>
+</p>
 
-- **Reading.** Mangaki reads manga, manhwa and webtoons on iPhone and iPad, from local files or your own Komga server. tanaki is a tiny server it can read from.
-- **Translation.** Command-line tools that translate manga pages and web novels on your own machine, with any OpenAI-compatible model.
-- **Mac.** A pixel desktop cat that shows what Claude Code is doing, and a terminal disk cleaner for build output and agent leftovers.
-- **Apple Health.** Export the whole HealthKit history from the iPhone, or turn Apple's export.zip into a SQLite database.
+Jutsu Studio makes Mangaki, a manga reader for iPhone and iPad, and the open-source tools around it: a tiny server for a folder of CBZ files, and translators for manga pages and web novels. None of them hosts or finds content. They work with the files you already have, and all of them are free and MIT-licensed.
 
-**Most starred:** [Purrminal](https://github.com/jutsustudio/Purrminal), a pixel desktop cat that shows what Claude Code and other AI coding agents are doing.
-
-Everything here is free and MIT-licensed. Mangaki and Health Export are on the App Store, and neither asks for an account or collects analytics.
-
-### iPhone and iPad
-
-<table>
-<tr>
-<td align="center" width="72"><img src="https://raw.githubusercontent.com/jutsustudio/mangaki/main/docs/logo.png" width="56" alt=""></td>
-<td><a href="https://github.com/jutsustudio/mangaki"><b>Mangaki</b></a> <a href="https://github.com/jutsustudio/mangaki/stargazers"><img src="https://img.shields.io/github/stars/jutsustudio/mangaki?style=social" alt="Stars" align="absmiddle"></a><br>A calm manga, manhwa and webtoon reader for iPhone and iPad. Local CBZ, EPUB and PDF files or your own Komga server, in 13 languages, with no ads. iOS 17 or later.</td>
-<td nowrap><a href="https://apps.apple.com/app/id6770254474">App Store</a> · <a href="https://mangaki.app/">Site</a></td>
-</tr>
-<tr>
-<td align="center" width="72"><img src="https://raw.githubusercontent.com/jutsustudio/apple-health-export/main/docs/icon.png" width="56" alt=""></td>
-<td><a href="https://github.com/jutsustudio/apple-health-export"><b>Health Export</b></a> <a href="https://github.com/jutsustudio/apple-health-export/stargazers"><img src="https://img.shields.io/github/stars/jutsustudio/apple-health-export?style=social" alt="Stars" align="absmiddle"></a><br>Export your whole Apple Health history to CSV, NDJSON, Apple's XML and SQLite, including libraries too large for the Health app's own export. Incremental exports and optional upload to WebDAV, such as Nextcloud.</td>
-<td nowrap><a href="https://apps.apple.com/app/id6808153529">App Store</a> · <a href="https://getnexis.app/health-export/">Site</a></td>
-</tr>
-</table>
-
-### Mac
+### Mangaki
 
 <table>
 <tr>
-<td align="center" width="72"><img src="https://raw.githubusercontent.com/jutsustudio/Purrminal/main/docs/logo.png" width="56" alt=""></td>
-<td><a href="https://github.com/jutsustudio/Purrminal"><b>Purrminal</b></a> <a href="https://github.com/jutsustudio/Purrminal/stargazers"><img src="https://img.shields.io/github/stars/jutsustudio/Purrminal?style=social" alt="Stars" align="absmiddle"></a><br>A pixel desktop cat for Claude Code and other AI coding agents. It naps while the agent is idle, types while it works, waves when it needs you and cries when a tool fails. macOS 13 or later.</td>
-<td nowrap><a href="https://github.com/jutsustudio/Purrminal/releases/latest">Download</a></td>
-</tr>
-<tr>
-<td align="center" width="72"><img src="https://raw.githubusercontent.com/jutsustudio/mac-dev-cleanup/main/assets/logo.png" width="56" alt=""></td>
-<td><a href="https://github.com/jutsustudio/mac-dev-cleanup"><b>mac-dev-cleanup</b></a> <a href="https://github.com/jutsustudio/mac-dev-cleanup/stargazers"><img src="https://img.shields.io/github/stars/jutsustudio/mac-dev-cleanup?style=social" alt="Stars" align="absmiddle"></a><br>Free up disk space from the terminal: Xcode DerivedData, node_modules, Rust target, Docker, and Claude Code and Codex leftovers. It shows what deleting each item costs and deletes nothing without <code>--yes</code>.</td>
-<td nowrap><a href="https://github.com/jutsustudio/mac-dev-cleanup/releases/latest">Download</a></td>
+<td align="center" width="96"><img src="https://raw.githubusercontent.com/jutsustudio/mangaki/main/docs/logo.png" width="80" alt=""></td>
+<td><a href="https://github.com/jutsustudio/mangaki"><b>Mangaki</b></a> <a href="https://github.com/jutsustudio/mangaki/stargazers"><img src="https://img.shields.io/github/stars/jutsustudio/mangaki?style=social" alt="Stars" align="absmiddle"></a><br>A calm reader for manga, manhwa and webtoons on iPhone and iPad. Import CBZ, EPUB and PDF from the Files app or connect your own Komga server, download chapters for offline reading, in 13 languages. No account, no ads, no analytics. iOS 17 or later.<br><br><a href="https://apps.apple.com/app/id6770254474"><b>App Store</b></a> · <a href="https://mangaki.app/">Website</a> · <a href="https://github.com/jutsustudio/mangaki">Source</a></td>
 </tr>
 </table>
 
-mac-dev-cleanup also installs with Homebrew: `brew install jutsustudio/tap/mac-dev-cleanup`
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jutsustudio/mangaki/main/docs/screenshots/library.jpg" width="24%" alt="Library">
+  <img src="https://raw.githubusercontent.com/jutsustudio/mangaki/main/docs/screenshots/series.jpg" width="24%" alt="Series page">
+  <img src="https://raw.githubusercontent.com/jutsustudio/mangaki/main/docs/screenshots/reader.jpg" width="24%" alt="Reader">
+  <img src="https://raw.githubusercontent.com/jutsustudio/mangaki/main/docs/screenshots/downloads.jpg" width="24%" alt="Downloads">
+</p>
 
-### Self-hosted
+### Tools
+
+Each tool works on its own, and together they cover the path from raw pages to the reader: manga-translate writes translated chapters as CBZ, tanaki serves a folder of CBZ files, and Mangaki reads from tanaki as from any Komga server.
 
 <table>
 <tr>
-<td align="center" width="72"><img src="https://raw.githubusercontent.com/jutsustudio/tanaki/main/docs/logo.png" width="56" alt=""></td>
-<td><a href="https://github.com/jutsustudio/tanaki"><b>tanaki</b></a> <a href="https://github.com/jutsustudio/tanaki/stargazers"><img src="https://img.shields.io/github/stars/jutsustudio/tanaki?style=social" alt="Stars" align="absmiddle"></a><br>A tiny server for a folder of CBZ files that speaks Komga's API, so Mangaki and other Komga clients read from it unchanged. A 4 MB static binary that idles at 12 MB of RAM.</td>
-<td nowrap><a href="https://github.com/jutsustudio/tanaki#quickstart">Docker</a> · <a href="https://mangaki.app/tanaki/">Site</a></td>
+<td width="33%" valign="top">
+<a href="https://github.com/jutsustudio/tanaki"><img src="https://raw.githubusercontent.com/jutsustudio/tanaki/main/docs/hero.png" alt="tanaki"></a><br>
+<a href="https://github.com/jutsustudio/tanaki"><b>tanaki</b></a> <a href="https://github.com/jutsustudio/tanaki/stargazers"><img src="https://img.shields.io/github/stars/jutsustudio/tanaki?style=social" alt="Stars" align="absmiddle"></a><br>
+A tiny server for a folder of CBZ files that speaks Komga's API, so Mangaki and other Komga clients read from it unchanged. A 4 MB static binary that idles at 12 MB of RAM.<br>
+<sub>Rust · <a href="https://github.com/jutsustudio/tanaki#quickstart">Docker</a> · <a href="https://mangaki.app/tanaki/">Website</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/jutsustudio/manga-translate"><img src="https://raw.githubusercontent.com/jutsustudio/manga-translate/main/docs/hero.jpg" alt="manga-translate"></a><br>
+<a href="https://github.com/jutsustudio/manga-translate"><b>manga-translate</b></a> <a href="https://github.com/jutsustudio/manga-translate/stargazers"><img src="https://img.shields.io/github/stars/jutsustudio/manga-translate?style=social" alt="Stars" align="absmiddle"></a><br>
+Translates manga and manhwa pages on your own machine: finds the speech bubbles, reads Japanese or Korean, translates with any OpenAI-compatible API and letters the text back.<br>
+<sub>Python · CUDA, Apple silicon or CPU · <a href="https://mangaki.app/manga-translate/">Website</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/jutsustudio/novel-translate"><img src="https://raw.githubusercontent.com/jutsustudio/novel-translate/main/docs/hero.png" alt="novel-translate"></a><br>
+<a href="https://github.com/jutsustudio/novel-translate"><b>novel-translate</b></a> <a href="https://github.com/jutsustudio/novel-translate/stargazers"><img src="https://img.shields.io/github/stars/jutsustudio/novel-translate?style=social" alt="Stars" align="absmiddle"></a><br>
+Translates web novels chapter by chapter with any OpenAI-compatible chat model, a local one included: glossary-locked names, paragraph-count checks and an optional critic pass.<br>
+<sub>Python · <a href="https://mangaki.app/novel-translate/">Website</a></sub>
+</td>
 </tr>
 </table>
 
-### Command-line tools
+Guides for manga readers and self-hosters: **[mangaki.app/blog](https://mangaki.app/blog/)**
 
-- **[manga-translate](https://github.com/jutsustudio/manga-translate)** · Translate manga and manhwa pages on your own machine: finds the speech bubbles, reads Japanese or Korean, translates with any OpenAI-compatible API and letters the text back. Runs on CUDA, Apple silicon or CPU. [Site](https://mangaki.app/manga-translate/)
-- **[novel-translate](https://github.com/jutsustudio/novel-translate)** · Translate web novels chapter by chapter with any OpenAI-compatible chat model: glossary-locked names, paragraph-count checks and an optional critic pass. [Site](https://mangaki.app/novel-translate/)
-- **[healthkit-rs](https://github.com/jutsustudio/healthkit-rs)** · Convert Apple Health's export.zip into a SQLite database of daily steps, heart rate, sleep, workouts and activity rings. A 176 MB export becomes a 696 KB database in under a second.
+### Other projects
 
-Guides for manga readers and self-hosters: **[mangaki.app](https://mangaki.app/blog/)**
+- **[Purrminal](https://github.com/jutsustudio/Purrminal)** · A pixel desktop cat that shows what Claude Code and other AI coding agents are doing. macOS 13 or later.
+- **[mac-dev-cleanup](https://github.com/jutsustudio/mac-dev-cleanup)** · Frees disk space from the terminal: Xcode DerivedData, node_modules, Rust target, Docker, and Claude Code and Codex leftovers.
+- **[Health Export](https://github.com/jutsustudio/apple-health-export)** · Exports your whole Apple Health history to CSV, NDJSON, Apple's XML and SQLite. [App Store](https://apps.apple.com/app/id6808153529)
+- **[healthkit-rs](https://github.com/jutsustudio/healthkit-rs)** · Turns Apple Health's export.zip into a SQLite database of daily steps, heart rate, sleep and workouts.
 
 If one of these saves you time, a ⭐ on its repo is how other people find it. To hear about new versions, open the repo and choose **Watch › Custom › Releases**.
